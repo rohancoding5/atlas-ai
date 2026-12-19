@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Atlas AI</string>
+	<key>CFBundleExecutable</key>
+	<string>AtlasAI</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.rohanseth.atlasai</string>
+	<key>CFBundleName</key>
+	<string>Atlas AI</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.0</string>
+	<key>CFBundleVersion</key>
+	<string>2.0</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Atlas AI controls apps when you ask it to, like playing music or opening a page. Nothing is sent anywhere.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Atlas AI listens for your wake words and voice requests. Audio is processed on this Mac and never leaves it.</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>Atlas looks at your screen only when you ask it to. Screenshots stay on this Mac.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Atlas AI uses on-device speech recognition to understand your voice requests.</string>
+</dict>
+</plist>

@@ -1,0 +1,10 @@
+.DS_Store
+dist/
+build/
+site/
+design/
+web/node_modules/
+web/dist/
+web/README.md
+Resources/web/
+*.dmg

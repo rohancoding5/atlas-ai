@@ -1,0 +1,11 @@
+{
+  "agent": "qwen3:8b",
+  "chat": "gemma3:4b",
+  "context": 16384,
+  "sizes": {
+    "gemma3:4b": "3.3 GB",
+    "qwen3:8b": "5.2 GB"
+  },
+  "tier": 16,
+  "vision": "gemma3:4b"
+}

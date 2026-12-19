@@ -1,0 +1,11 @@
+{
+  "agent": "llama3.2:3b",
+  "chat": "llama3.2:3b",
+  "context": 8192,
+  "sizes": {
+    "llama3.2:3b": "2.0 GB",
+    "moondream": "1.7 GB"
+  },
+  "tier": 8,
+  "vision": "moondream"
+}
